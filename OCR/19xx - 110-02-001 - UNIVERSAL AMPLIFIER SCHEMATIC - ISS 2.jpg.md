@@ -33,7 +33,7 @@ Wiki page: [M110](../../../../PAGES/M110.md)
 - **Title block:** (359, 20)–(432, 30) mm: WBS · WARD-BeCk SYSTEMS
 - **Wiring (first pass):** 57 connected wire groups from 393 runs; labelled ends: 210 mm → 6520, {38k, {R8k, Is0k; 157 mm → IC15, 3826; 128 mm → R22 _, S6k, 500/35, ZN4037; 84 mm → 2N3645, ZN3569, CRZ, INZO7O; 67 mm → 00/35, Sok, Isoto, Fox
 
-Every curve, box, word and wire group: [19xx - 110-02-001 - UNIVERSAL AMPLIFIER SCHEMATIC - ISS 2 (traced).json](../SCHEMATICS/19xx%20-%20110-02-001%20-%20UNIVERSAL%20AMPLIFIER%20SCHEMATIC%20-%20ISS%202%20(traced).json) (the CAD file: `19xx - 110-02-001 - UNIVERSAL AMPLIFIER SCHEMATIC - ISS 2 (traced).dxf`).
+Every curve, box, word and wire group: [19xx - 110-02-001 - UNIVERSAL AMPLIFIER SCHEMATIC - ISS 2 (traced).json](../SCHEMATICS/19xx%20-%20110-02-001%20-%20UNIVERSAL%20AMPLIFIER%20SCHEMATIC%20-%20ISS%202%20%28traced%29.json) (the CAD file: `19xx - 110-02-001 - UNIVERSAL AMPLIFIER SCHEMATIC - ISS 2 (traced).dxf`).
 
 ## Full text
 

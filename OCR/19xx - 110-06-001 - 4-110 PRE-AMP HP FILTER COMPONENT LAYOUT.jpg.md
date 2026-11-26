@@ -30,7 +30,7 @@ Faded, noisy scan of a component layout with a Ward-Beck title block running ver
 - **Dots (junctions):** 155
 - **Words (OCR):** 13 in 13 lines: 0F · 19 · 7id: · 24 · 72 · 34 · Ld · 23 · 425 · 912- · 4431 · 6c7sNZ
 
-Every curve, box, word and wire group: [19xx - 110-06-001 - 4-110 PRE-AMP HP FILTER COMPONENT LAYOUT (traced).json](../SCHEMATICS/19xx%20-%20110-06-001%20-%204-110%20PRE-AMP%20HP%20FILTER%20COMPONENT%20LAYOUT%20(traced).json) (the CAD file: `19xx - 110-06-001 - 4-110 PRE-AMP HP FILTER COMPONENT LAYOUT (traced).dxf`).
+Every curve, box, word and wire group: [19xx - 110-06-001 - 4-110 PRE-AMP HP FILTER COMPONENT LAYOUT (traced).json](../SCHEMATICS/19xx%20-%20110-06-001%20-%204-110%20PRE-AMP%20HP%20FILTER%20COMPONENT%20LAYOUT%20%28traced%29.json) (the CAD file: `19xx - 110-06-001 - 4-110 PRE-AMP HP FILTER COMPONENT LAYOUT (traced).dxf`).
 
 ## Full text
 
