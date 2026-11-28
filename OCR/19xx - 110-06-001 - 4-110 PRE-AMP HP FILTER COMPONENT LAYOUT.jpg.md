@@ -1,5 +1,5 @@
 # 19xx - 110-06-001 - 4-110 PRE-AMP HP FILTER COMPONENT LAYOUT.jpg
-Wiki page: [M110](../../../../PAGES/M110.md)
+Wiki page: [M110](../)
 
 
 - **Year:** unknown (title block (read by eye))

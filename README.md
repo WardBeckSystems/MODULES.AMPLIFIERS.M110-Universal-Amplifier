@@ -1,6 +1,6 @@
 # M110 Universal Amplifier · Amplifiers
 
-Ward-Beck Systems M110. Wiki page: [M110 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M110.html)
+Ward-Beck Systems M110. Wiki page: [M110 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.AMPLIFIERS.M110-Universal-Amplifier/)
 
 | Folder | What is in it | Files |
 |---|---|---|

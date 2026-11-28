@@ -1,5 +1,5 @@
 # 19xx - 110-02-001 - UNIVERSAL AMPLIFIER SCHEMATIC - ISS 2.jpg
-Wiki page: [M110](../../../../PAGES/M110.md)
+Wiki page: [M110](../)
 
 
 - **Year:** unknown (title block (read by eye))
